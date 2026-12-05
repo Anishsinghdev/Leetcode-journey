@@ -4,7 +4,7 @@ class Solution {
 
         for (int n : nums) {
             long num = n;
-            // Ignore duplicates
+           
             if ((first != null && num == first) ||
                 (second != null && num == second) ||
                 (third != null && num == third)) {
