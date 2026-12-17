@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3665-twisted-mirror-path-count) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Backtracking
@@ -626,6 +627,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3514-number-of-unique-xor-triplets-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Anishsinghdev/Leetcode-journey/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Randomized
 |  |
 | ------- |
