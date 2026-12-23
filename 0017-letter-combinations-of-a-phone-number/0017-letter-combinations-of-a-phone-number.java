@@ -1,28 +1,29 @@
 class Solution {
-    private static final String[] MAP = {
-        "", "", "abc", "def", "ghi", "jkl",
-        "mno", "pqrs", "tuv", "wxyz"
-    };
-
-    public List<String> letterCombinations(String digits) {
-        List<String> res = new ArrayList<>();
-        if (digits == null || digits.length() == 0) return res;
-
-        backtrack(digits, 0, new StringBuilder(), res);
-        return res;
-    }
-
-    private void backtrack(String digits, int idx, StringBuilder sb, List<String> res) {
-        if (idx == digits.length()) {
-            res.add(sb.toString());
+    public static void solve(String digits , String[] mapping , StringBuilder output ,List<String>ans , int index){
+        if(index>=digits.length()){
+            ans.add(output.toString());
             return;
         }
 
-        String letters = MAP[digits.charAt(idx) - '0'];
-        for (char c : letters.toCharArray()) {
-            sb.append(c);
-            backtrack(digits, idx + 1, sb, res);
-            sb.deleteCharAt(sb.length() - 1);
+        int value = digits.charAt(index) - '0';
+        String mappingstring = mapping[value];
+
+
+        for(int i=0;i<mappingstring.length();i++){
+            output.append(mappingstring.charAt(i));
+
+            solve(digits , mapping , output , ans , index+1);
+            // backtracking
+            output.deleteCharAt(output.length()-1);
         }
+    }
+    public List<String> letterCombinations(String digits) {
+        String[] mapping = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+        StringBuilder output = new StringBuilder();
+        List<String> ans = new ArrayList<>();
+        int index = 0;
+        solve(digits , mapping , output , ans ,index);
+        return ans;
+        
     }
 }
