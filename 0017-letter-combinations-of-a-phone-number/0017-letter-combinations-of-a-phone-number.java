@@ -1,28 +1,29 @@
 class Solution {
-    public static void solve(String digits , String[] mapping , StringBuilder output ,List<String>ans , int index){
-        if(index>=digits.length()){
+    public static void solve(String digits ,List<String> ans,StringBuilder output ,String[]mapping , int index ){
+        if(index >= digits.length()){
             ans.add(output.toString());
-            return;
+            return ;
         }
+        int digit = digits.charAt(index) - '0';
+        String letter = mapping[digit];
 
-        int value = digits.charAt(index) - '0';
-        String mappingstring = mapping[value];
+        // try every letter choice;
+        for(int i=0;i<letter.length();i++){
+            output.append(letter.charAt(i));
 
+            solve(digits , ans , output , mapping , index+1);
 
-        for(int i=0;i<mappingstring.length();i++){
-            output.append(mappingstring.charAt(i));
-
-            solve(digits , mapping , output , ans , index+1);
-            // backtracking
             output.deleteCharAt(output.length()-1);
         }
     }
     public List<String> letterCombinations(String digits) {
-        String[] mapping = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
-        StringBuilder output = new StringBuilder();
         List<String> ans = new ArrayList<>();
-        int index = 0;
-        solve(digits , mapping , output , ans ,index);
+        StringBuilder output = new StringBuilder();
+         if (digits == null || digits.length() == 0) {
+            return ans;
+        }
+        String[] mapping = {"","","abc","def","ghi","jkl","mno","pqrs","tuv","wxyz"};
+        solve(digits , ans , output , mapping , 0);
         return ans;
         
     }
